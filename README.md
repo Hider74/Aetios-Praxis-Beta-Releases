@@ -72,8 +72,8 @@ and tells you; it never cuts text short.
 | Windows | `%APPDATA%\Aetios Praxis` (logs in `logs\main.log`) |
 | Mac | `~/Library/Application Support/Aetios Praxis` (logs in `logs/main.log`) |
 
-The logs do not contain case text, prompts or AI replies. If you report a problem, please attach
-`main.log`.
+If you report a problem, please attach `main.log`. **Look through that file first:** it may contain
+words from your case.
 
 ## Known limits of this version
 
@@ -109,4 +109,9 @@ This test version is provided to invited testers for evaluation only. By install
 
 - you will use fictional information only, and will not enter details of real people;
 - you will not use it in the assessment, care or treatment of any person;
-- you will not share, sell or publish the installers, or
+- you will not share, sell or publish the installers, or copy, modify or reverse-engineer the app;
+- it is provided "as is", without warranty of any kind, and Aetios AI is not liable for any loss arising from its use;
+- feedback you give may be used to improve the app;
+- access may be withdrawn at any time.
+
+The app includes open-source components, which remain under their own licences.
